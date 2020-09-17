@@ -23,6 +23,16 @@
 
 
 # 2. Creating a form
+
+To create a form in SwiftUI simply declare a form view within the body of your view
+`
+>      var body: some View {
+>          Form {
+>              Text("Hello World!")
+>          }
+>      }
+`
+
 # 3. Adding a navigation bar
 # 4. Modifying program state
 # 5. Binding state to user interface controls
